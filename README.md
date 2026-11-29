@@ -1,6 +1,6 @@
 # NLP_Project
 
-Members name:
+Members' Names:
 Mona Saud Alsubaie,
 Zainab Qusai AL Saeed,
 Renad Emad Aleid.
